@@ -836,7 +836,9 @@ def launch_ui():
         json_out = gr.JSON(label="Result")
         gr.Markdown("AI-extracted. Verify against the original document.")
         btn.click(run, [file_in, prompt_in, title_in, cat_in, ai_in], [note_out, json_out])
-    demo.launch(theme=gr.themes.Soft())
+    demo.queue().launch(theme=gr.themes.Soft(),
+                    server_name="0.0.0.0",
+                    server_port=int(os.environ.get("PORT", 7860)))
 
 
 def main():
