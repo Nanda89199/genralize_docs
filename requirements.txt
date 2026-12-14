@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+groq
+slowapi
+python-dotenv
+requests
+pillow
+gradio
+pymupdf
